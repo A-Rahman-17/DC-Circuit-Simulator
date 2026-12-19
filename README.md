@@ -4,8 +4,7 @@ A single-file, offline-ready browser Circuit Simulator built with plain HTML, CS
 
 ## Live Demo
 
-* **GitHub Pages:** [https://a-rahman-17.github.io/DC-Circuit-Simulator/](https://www.google.com/search?q=https%3A%2F%2Fa-rahman-17.github.io%2FDC-Circuit-Simulator%2F)
-
+* **GitHub Pages:** https://a-rahman-17.github.io/DC-Circuit-Simulator/
 ## Features
 
 * **Schematic Editor:** Snap-to-grid placement with zoom & pan (`35%–250%`, expandable grid dots), manual **Light / Dark mode** toggle, rotate/flip (`R`), delete (`Del`), undo/redo (`Ctrl+Z` / `Ctrl+Shift+Z`), and JSON Save/Load.
